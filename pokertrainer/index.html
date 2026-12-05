@@ -56,7 +56,7 @@
   .lead { font-size: 1.25rem; color: var(--muted); max-width: 760px; margin: 0 auto 28px; }
   .platforms { display: inline-flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
   .screenshots { padding-top: 24px; border-top: 0; }
-  .screenshot-stack { display: flex; flex-direction: column; gap: 24px; }
+  .screenshot-stack { display: flex; flex-direction: column; gap: 72px; }
   .screenshot-placeholder {
     display: flex; align-items: center; justify-content: center; text-align: center;
     color: var(--muted); background: #f3f5f8; border: 2px dashed #aab3c1;
@@ -65,8 +65,10 @@
   .screenshot-placeholder strong { display: block; color: var(--ink); font-size: 1.1rem; }
   .screenshot-placeholder span { display: block; font-size: 0.9rem; }
   .iphone-landscape-placeholder { aspect-ratio: 19.5 / 9; border-radius: 12px; }
-  .screenshot-label { margin: 10px 0 0; font-weight: 700; text-align: center; }
-  .screenshot-img { width: 100%; border-radius: 12px; display: block; }
+  .screenshot-label { margin: 16px 0 0; font-weight: 700; text-align: center; font-size: 1.5rem; }
+  .screenshot-stack > div { padding-bottom: 32px; border-bottom: 1px solid #e5e9f0; }
+  .screenshot-stack > div:last-child { padding-bottom: 0; border-bottom: 0; }
+  .screenshot-img { width: 100%; max-width: 640px; margin: 0 auto; border-radius: 12px; display: block; }
   .pill {
     border: 1px solid var(--line); background: var(--card);
     padding: 6px 14px; border-radius: 999px; font-size: 0.9rem;
@@ -201,13 +203,16 @@
     <div class="screenshot-stack">
       <div>
         <img class="screenshot-img" src="mac-01-real-table-2560x1600.png" alt="Poker Trainer on Mac — real table view">
-        <p class="screenshot-label">Poker Trainer on Mac</p>
+        <p class="screenshot-label">💻 Poker Trainer on Mac</p>
       </div>
       <div>
-        <div class="screenshot-placeholder iphone-landscape-placeholder" role="img" aria-label="Placeholder for an iPhone app screenshot">
-          <div><strong>iPhone screenshot</strong><span>Replace with a landscape screenshot of the app on iPhone</span></div>
-        </div>
-        <p class="screenshot-label">Poker Trainer on iPhone</p>
+        <img class="screenshot-img" src="ios-02-table-win-pot-190-2556x1179.png" alt="Poker Trainer on iPhone — You win the pot!">
+
+        <p class="screenshot-label">📱 Poker Trainer on iPhone</p>
+      </div>
+      <div>
+        <img class="screenshot-img" src="ipad-09-hand-replay-2732x2048.png" alt="Poker Trainer on iPad — hand replay, step by step">
+        <p class="screenshot-label">Poker Trainer on iPad</p>
       </div>
     </div>
   </div>
